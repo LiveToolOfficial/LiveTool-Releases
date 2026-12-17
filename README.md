@@ -2,7 +2,7 @@
 
 A modern, customizable audio and automation tool for gamers, streamers, and VR users.
 
-**[⬇ Download Live Tool 0.1.3 · Windows x64](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.3/LiveToolPrivateBeta_0.1.3_x64-setup.exe)** · [Public beta release notes and checksums](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/tag/v0.1.3)
+**[⬇ Download Live Tool 0.1.5 · Windows x64](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.5/LiveToolPrivateBeta_0.1.5_x64-setup.exe)** · [Public beta release notes and checksums](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/tag/v0.1.5)
 
 **Live Tool itself is completely free.** No Live Tool account is needed.
 
