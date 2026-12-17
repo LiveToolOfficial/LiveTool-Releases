@@ -66,4 +66,8 @@ Welcome to Live Tool.
 3. Follow the [installation instructions](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.3/Installation.md) to verify the checksum and run setup. If Microsoft WebView2 is missing, setup needs internet access to install it.
 4. Launch Live Tool and take the optional tour. The Audio Mixer starts disabled. Set up your virtual cables before enabling routing, and try it outside a call or stream first.
 
+
+Live Tool is free-to-use, proprietary, closed-source software. This repository is provided exclusively for official downloads, updates, and release documentation. Live Tool's proprietary source code is not publicly distributed. All rights reserved.
+
+
 **Support** · [LiveTool.support@gmail.com](mailto:LiveTool.support@gmail.com)
