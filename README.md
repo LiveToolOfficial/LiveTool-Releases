@@ -2,7 +2,7 @@
 
 A modern, customizable audio and automation tool for gamers, streamers, and VR users.
 
-**[⬇ Download Live Tool 0.1.5 · Windows x64](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.5/LiveToolPrivateBeta_0.1.5_x64-setup.exe)** · [Public beta release notes and checksums](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/tag/v0.1.5)
+**[⬇ Download Live Tool 0.1.8 · Windows x64](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.8/LiveToolPrivateBeta_0.1.8_x64-setup.exe)** · [Public beta release notes and checksums](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/tag/v0.1.8)
 
 **Live Tool itself is completely free.** No Live Tool account is needed.
 
@@ -61,9 +61,9 @@ Welcome to Live Tool.
 
 ## Installation
 
-1. Review the [Public Beta EULA](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.3/EULA.txt) and [Privacy Notice](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.3/Privacy.txt).
-2. Download the Windows x64 installer from the [official release](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/tag/v0.1.3). The setup filename still includes `PrivateBeta` for compatibility.
-3. Follow the [installation instructions](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.3/Installation.md) to verify the checksum and run setup. If Microsoft WebView2 is missing, setup needs internet access to install it.
+1. Review the [Public Beta EULA](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.8/EULA.txt) and [Privacy Notice](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.8/Privacy.txt).
+2. Download the Windows x64 installer from the [official release](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/tag/v0.1.8). The setup filename still includes `PrivateBeta` for compatibility.
+3. Follow the [installation instructions](https://github.com/LiveToolOfficial/LiveTool-Releases/releases/download/v0.1.8/Installation.md) to verify the checksum and run setup. If Microsoft WebView2 is missing, setup needs internet access to install it.
 4. Launch Live Tool and take the optional tour. The Audio Mixer starts disabled. Set up your virtual cables before enabling routing, and try it outside a call or stream first.
 
 
